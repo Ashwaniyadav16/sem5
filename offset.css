@@ -1,0 +1,19 @@
+.row{
+    border: 4px solid red;
+}
+
+.container{
+    border: 3px solid rgb(3, 0, 188);
+
+}
+
+.col-5,.col-7{
+    border: 2px solid yellow;
+
+}
+#pink{
+    background-color: pink;
+}
+#lblue{
+    background-color: lightblue;
+}

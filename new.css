@@ -1,0 +1,5 @@
+.row{border: 5px solid red;}
+.container{ border: 5px solid green;}
+.col-md-5,.col-sm-7,col-6{border: 5px solid yellow;}
+#pink{background-color: pink;}
+#lblue{background-color: lightblue;}
